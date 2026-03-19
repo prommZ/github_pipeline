@@ -1,0 +1,9 @@
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/tfplan
+terraform/tfplan.json
+terrafrom/.terraform/
+terrafrom/*.tfstate
+terrafrom/tfplan
+terrafrom/tfplan.json
